@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 
-const API_URL = 'http://localhost:5000/api/templates';
+const API_URL = 'https://email-tool-backend.vercel.app/api/templates';
 
 const TemplateManager = () => {
   const [templates, setTemplates] = useState([]);

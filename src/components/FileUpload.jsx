@@ -15,7 +15,7 @@ const FileUpload = ({ onFileUpload }) => {
   // Fetch available templates
   useEffect(() => {
     const token = localStorage.getItem('token');
-    fetch('http://localhost:5000/api/templates', {
+    fetch('https://email-tool-backend.vercel.app/api/templates', {
       headers: {
         'Authorization': `Bearer ${token}`
       }
@@ -102,7 +102,7 @@ const FileUpload = ({ onFileUpload }) => {
 
     try {
       const token = localStorage.getItem('token');
-      const res = await fetch('http://localhost:5000/api/emails/send', {
+      const res = await fetch('https://email-tool-backend.vercel.app/api/emails/send', {
         method: 'POST',
         headers: { 
           'Content-Type': 'application/json',
